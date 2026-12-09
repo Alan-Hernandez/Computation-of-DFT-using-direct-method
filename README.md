@@ -9,7 +9,7 @@ PC installed with SCILAB
 // DISCRETE FOURIER TRANSFORM 
 
 DIRECT METHOD:
-
+```
 clc;
 
 clear;
@@ -62,7 +62,7 @@ subplot(3,1,3);
 plot2d3(K, phase);
 
 xtitle("Phase Spectrum", "k", "Phase (radians)"
-
+```
 ### CALCULATIONS:
 
 <img width="702" height="1280" alt="image" src="https://github.com/user-attachments/assets/6c807c09-45ce-410c-8758-13b2cb264080" />
